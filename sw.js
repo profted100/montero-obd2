@@ -1,6 +1,6 @@
 // Stores the app so it opens without internet. The online copy wins when reachable.
-const CACHE = "montero-v1.2";
-const FILES = ["./", "index.html", "manifest.webmanifest", "icon-v2-192.png", "icon-v2-512.png"];
+const CACHE = "montero-v1.2-icon3";
+const FILES = ["./", "index.html", "manifest.webmanifest", "icon-v3-192.png", "icon-v3-512.png"];
 self.addEventListener("install", e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(
